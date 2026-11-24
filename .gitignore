@@ -31,3 +31,5 @@ Thumbs.db
 
 # 签名密码写在 local.properties（已被上面忽略），app/build.gradle.kts 从那里读。
 # 没有 keystore 时 release 包会自动退回 debug 签名，不影响他人构建。
+# AI 协作记忆不入库
+.workbuddy/
