@@ -220,3 +220,11 @@ app/src/main/java/com/kpa/reader/
 - 没做避头尾、中英混排间距、标点悬挂
 
 后续可补：搜索历史、脚注链接跳转、TTS 朗读、双栏排版。
+
+---
+
+## 许可证
+
+本项目采用 [MITNC-1.0（MIT + NO CLAUDE License）](LICENSE) 发布，详见 [LICENSE](LICENSE)。
+
+Copyright (c) 2026 w-PiaoPiao
